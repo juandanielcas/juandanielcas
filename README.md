@@ -23,16 +23,7 @@ Soy estudiante con enfoque en **desarrollo backend y web**. Me apasiona la tecno
 
 *Student from Peru, passionate about software development, REST APIs, databases and building solutions to real-world problems.*
 
-```javascript
-const juanDaniel = {
-  location: "Huancayo, Perú 🇵🇪",
-  role: "Student & aspiring software developer",
-  focus: ["Backend", "Web Development", "REST APIs"],
-  interests: ["Software Architecture", "Databases", "Clean Code"],
-  learning: ["Automation", "Software Testing", "Best Practices"],
-  goal: "Build useful software and never stop learning 🚀"
-};
-```
+📍 **Huancayo, Perú** · 💻 **Desarrollo de software** · 🚀 **Aprendizaje continuo**
 
 ## ⚡ Mi universo tecnológico · Tech stack
 
