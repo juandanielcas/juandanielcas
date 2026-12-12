@@ -3,7 +3,7 @@
 <img width="100%" alt="Juan Daniel Castro — estudiante de Ingeniería de Sistemas y Computación, desarrollo Backend y Web" src="assets/hero-neon.svg"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juandanielcas)
-[![Portafolio](https://img.shields.io/badge/PORTAFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://juandanielcas.github.io/portafolio-arquitectura/)
+[![Portafolio web](https://img.shields.io/badge/MI_PORTAFOLIO_WEB-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://juandanielcas.github.io/juandanielcas/)
 ![Perú](https://img.shields.io/badge/PER%C3%9A-E11D48?style=for-the-badge)
 ![Learning](https://img.shields.io/badge/ALWAYS_LEARNING-0891B2?style=for-the-badge&logo=bookstack&logoColor=white)
 
