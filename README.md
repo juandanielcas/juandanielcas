@@ -1,10 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Juan Daniel Castro Pérez | Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,35:DB2777,70:2563EB,100:06B6D4&height=240&section=header&text=Juan%20Daniel%20Castro&fontSize=43&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=CODE%20%2B%20CREATIVITY%20%2B%20TECHNOLOGY&descAlignY=59&descSize=15"/>
-
-<img alt="Desarrollo backend, APIs REST y tecnología" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=520&lines=Hola%2C+soy+Juan+Daniel!;Backend+%26+Web+Development;REST+APIs+%2B+Databases;Always+learning%2C+always+building"/>
-
-<br/>
+<img width="100%" alt="Juan Daniel Castro — estudiante de Ingeniería de Sistemas y Computación, desarrollo Backend y Web" src="assets/hero-neon.svg"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juandanielcas)
 [![Portafolio](https://img.shields.io/badge/PORTAFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://juandanielcas.github.io/portafolio-arquitectura/)
@@ -19,9 +15,11 @@
 
 ## 🪐 Sobre mí · About me
 
-Soy estudiante con enfoque en **desarrollo backend y web**. Me apasiona la tecnología, aprender nuevas herramientas y transformar ideas en soluciones digitales útiles, funcionales y mantenibles.
+Soy estudiante de **Ingeniería de Sistemas y Computación**, apasionado por el desarrollo de software, la innovación tecnológica y la creación de soluciones digitales. Mi enfoque está orientado al desarrollo Backend y Web, la arquitectura de software, las bases de datos y la integración de APIs REST.
 
-*Student from Peru, passionate about software development, REST APIs, databases and building solutions to real-world problems.*
+Me motiva afrontar nuevos desafíos, explorar tecnologías emergentes y desarrollar sistemas eficientes, escalables y seguros, aplicando buenas prácticas de ingeniería de software y aprendizaje continuo.
+
+*Systems and Computing Engineering student from Peru, focused on backend and web development, software architecture, databases and REST APIs.*
 
 📍 **Huancayo, Perú** · 💻 **Desarrollo de software** · 🚀 **Aprendizaje continuo**
 
@@ -60,6 +58,10 @@ Soy estudiante con enfoque en **desarrollo backend y web**. Me apasiona la tecno
 ---
 
 ## 🚀 Laboratorio de proyectos · Selected projects
+
+<div align="center">
+<img width="100%" src="assets/project-grid.svg" alt="Tarjetas visuales de TechAsset, BodegaStock María, VLSM Calculator, ConstruSoft Ticket, Citas médicas y Portafolio de arquitectura"/>
+</div>
 
 | 💡 Proyecto | 🎯 Solución |
 | :--- | :--- |
@@ -120,6 +122,6 @@ Soy estudiante con enfoque en **desarrollo backend y web**. Me apasiona la tecno
 
 ![Visitas al perfil](https://komarev.com/ghpvc/?username=juandanielcas&color=blueviolet&style=for-the-badge&label=VISITAS+AL+PERFIL)
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,35:DB2777,70:2563EB,100:06B6D4&height=120&section=footer"/>
+
 
 </div>
