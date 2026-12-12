@@ -108,6 +108,24 @@ Me motiva afrontar nuevos desafíos, explorar tecnologías emergentes y desarrol
 
 </div>
 
+### 🐍 Contribution snake · GitHub Actions
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg"/>
+  <img width="100%" src="assets/snake-dark.svg" alt="Serpiente animada basada en mis contribuciones de GitHub"/>
+</picture>
+</div>
+
+<div align="center">
+
+[![Automation](https://github.com/juandanielcas/juandanielcas/actions/workflows/snake.yml/badge.svg)](https://github.com/juandanielcas/juandanielcas/actions/workflows/snake.yml)
+
+<sub>Animación generada automáticamente cada día a partir de mi actividad real en GitHub.</sub>
+
+</div>
+
 ### 🌌 Mapa de actividad
 
 [![Gráfico de contribuciones](https://github-readme-activity-graph.vercel.app/graph?username=juandanielcas&bg_color=141321&color=f8d9ed&line=22d3ee&point=f472b6&area=true&area_color=8b5cf6&hide_border=true)](https://github.com/juandanielcas)
