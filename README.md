@@ -4,7 +4,9 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juandanielcas)
 [![Portafolio web](https://img.shields.io/badge/MI_PORTAFOLIO_WEB-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://juandanielcas.github.io/juandanielcas/)
-[![Servicios](https://img.shields.io/badge/SERVICIOS_DIGITALES-0891B2?style=for-the-badge&logo=codeforces&logoColor=white)](https://juandanielcas.github.io/juandanielcas/servicios.html)
+[![Servicios](https://img.shields.io/badge/ORBITA_SOFTWARE-9333EA?style=for-the-badge&logo=codeforces&logoColor=white)](https://juandanielcas.github.io/juandanielcas/servicios.html)
+[![Instagram comercial](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/orbita_software/)
+[![TikTok comercial](https://img.shields.io/badge/TikTok-111111?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@orbitasoftware)
 ![Perú](https://img.shields.io/badge/PER%C3%9A-E11D48?style=for-the-badge)
 ![Learning](https://img.shields.io/badge/ALWAYS_LEARNING-0891B2?style=for-the-badge&logo=bookstack&logoColor=white)
 
