@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09090a"><meta name="portfolio-release" content="v12"><meta name="description" content="J Daniel — estudiante de Ingeniería de Sistemas y Computación, backend y web."><title>J Daniel — Desarrollador Backend y Web</title>
+<html lang="es" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09090a"><meta name="portfolio-release" content="v12.1"><meta name="description" content="J Daniel — estudiante de Ingeniería de Sistemas y Computación, backend y web."><title>J Daniel — Desarrollador Backend y Web</title>
 <link rel="canonical" href="https://juandanielcas.github.io/juandanielcas/">
 <meta property="og:title" content="J Daniel | Developer Portfolio">
 <meta property="og:description" content="Ingeniería de Sistemas y Computación · Backend · Web · Proyectos de software">
@@ -7,7 +7,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://juandanielcas.github.io/juandanielcas/assets/images/perfil.webp?v=10">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="assets/jd-mark.svg?v=1">
 <script>
 (()=>{const u=new URL(location.href);let changed=false;for(const key of [...u.searchParams.keys()]){if(/^utm_/i.test(key)){u.searchParams.delete(key);changed=true}}if(changed)history.replaceState(history.state,'',u.pathname+u.search+u.hash)})();
 </script>
@@ -214,8 +214,23 @@ html[data-theme=light][data-palette=blue]{--accent:#185bc0;--accent2:#185bc0}htm
 html.motion-paused .project{transform:none!important}html.motion-paused .orbit-ring{animation:none!important}
 @media(prefers-reduced-motion:reduce){.project{transform:none!important}.orbit-ring{animation:none!important}}
 
+/* Personal brand — custom JD monogram */
+.top .jd-brand{display:inline-flex;align-items:center;gap:9px;flex:none;text-decoration:none;white-space:nowrap;letter-spacing:normal}
+.jd-symbol{width:56px;height:37px;overflow:visible;flex:none}
+.jd-j{fill:var(--ink);transform-origin:center;animation:jdForm .46s ease-out both}
+.jd-d{fill:var(--hot);transform-origin:center;animation:jdForm .52s .12s ease-out both}
+.jd-brand:hover .jd-d,.jd-brand:focus-visible .jd-d{filter:drop-shadow(0 0 5px color-mix(in srgb,var(--hot) 55%,transparent))}
+.jd-wordmark{display:grid;gap:3px;line-height:1;letter-spacing:normal}
+.jd-wordmark strong{font:850 14px/1 system-ui,sans-serif;letter-spacing:.065em;color:var(--ink)}
+.jd-wordmark small{font:700 7.5px/1.2 system-ui,sans-serif;letter-spacing:.115em;color:var(--accent)}
+@keyframes jdForm{from{opacity:0;transform:translateX(-5px) scale(.9)}to{opacity:1;transform:translateX(0) scale(1)}}
+@media(max-width:1240px) and (min-width:1111px){.jd-wordmark{display:none}}
+@media(max-width:760px){.jd-wordmark{display:none}.jd-symbol{width:47px;height:32px}}
+@media(max-width:380px){.jd-symbol{width:38px;height:29px}}
+@media(prefers-reduced-motion:reduce){.jd-j,.jd-d{animation:none}}
+
 </style></head><body><a class="skip" href="#main">Saltar al contenido</a>
-<header class="top"><nav class="wrap" aria-label="Navegación principal"><a class="brand" href="#inicio"><b>&lt;</b>JD<b>/&gt;</b></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menú ☰</button><div class="navlinks" id="navlinks"><a href="#inicio">Inicio</a><a href="#proyectos">Proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#tecnologias">Tecnologías</a><a href="#laboratorio">Laboratorio</a><a href="#contacto">Contacto</a><a class="nav-orbita" href="servicios.html">Órbita Software ↗</a></div><div class="nav-controls"><button class="theme utility-btn" id="open-command" type="button" aria-label="Acceso rápido" title="Ctrl + K">⌘ K</button><button class="theme utility-btn" id="open-colors" type="button" aria-label="Cambiar color" title="Cambiar color">◉</button><button class="theme lang-toggle" id="language" type="button" aria-label="Cambiar a inglés">EN</button><button class="theme motion-toggle" id="motion" type="button" aria-label="Pausar animaciones" aria-pressed="false">Ⅱ</button><button class="theme" id="theme" type="button" aria-label="Cambiar tema" title="Cambiar tema">☀</button></div></nav><div class="progress" id="progress"></div></header>
+<header class="top"><nav class="wrap" aria-label="Navegación principal"><a class="brand jd-brand" href="#inicio" aria-label="J Daniel Developer Studio — Inicio"><svg class="jd-symbol" viewBox="0 0 110 72" aria-hidden="true" focusable="false"><path class="jd-j" d="M5 6H40V43Q40 66 18 66H5V50H18Q25 50 25 42V21H5Z"/><path class="jd-d" d="M50 6H70Q101 6 101 36Q101 66 70 66H50V50H70Q85 50 85 36Q85 22 70 22H50Z"/></svg><span class="jd-wordmark"><strong>J DANIEL</strong><small>DEVELOPER STUDIO</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menú ☰</button><div class="navlinks" id="navlinks"><a href="#inicio">Inicio</a><a href="#proyectos">Proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#tecnologias">Tecnologías</a><a href="#laboratorio">Laboratorio</a><a href="#contacto">Contacto</a><a class="nav-orbita" href="servicios.html">Órbita Software ↗</a></div><div class="nav-controls"><button class="theme utility-btn" id="open-command" type="button" aria-label="Acceso rápido" title="Ctrl + K">⌘ K</button><button class="theme utility-btn" id="open-colors" type="button" aria-label="Cambiar color" title="Cambiar color">◉</button><button class="theme lang-toggle" id="language" type="button" aria-label="Cambiar a inglés">EN</button><button class="theme motion-toggle" id="motion" type="button" aria-label="Pausar animaciones" aria-pressed="false">Ⅱ</button><button class="theme" id="theme" type="button" aria-label="Cambiar tema" title="Cambiar tema">☀</button></div></nav><div class="progress" id="progress"></div></header>
 <main id="main"><section class="hero editorial studio portfolio-hero" id="inicio"><canvas class="hero-particles" id="hero-particles" aria-hidden="true"></canvas><div class="wrap portfolio-grid">
 <div class="portfolio-intro">
 <p class="portfolio-kicker"><span></span> BACKEND · WEB DEVELOPMENT</p>
